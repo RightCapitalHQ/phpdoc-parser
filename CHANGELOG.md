@@ -1,3 +1,13 @@
+## 0.6.4 (2026-12-23)
+
+### 🩹 Fixes
+
+- ci: retire Stale and Lock workflows ([fddbc8e](https://github.com/RightCapitalHQ/phpdoc-parser/commit/fddbc8e))
+
+### ❤️ Thank You
+
+- Jiahao Guo @frantic1048
+
 ## 0.6.3 (2026-11-16)
 
 ### 🩹 Fixes
